@@ -55,6 +55,13 @@ The script displayed:
 
 **Successfully onboarded machine to Microsoft Defender for Endpoint.**
 
+### Evidence – Onboarding Script Success
+
+The onboarding script completed successfully and confirmed that the endpoint was onboarded.
+
+![Microsoft Defender onboarding script success](../screenshots-sanitised/scenario-1/03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png)
+
+
 ### Step 5 – Verify the Device in the Defender Portal
 
 I opened the Microsoft Defender portal and checked the device inventory.
@@ -66,6 +73,12 @@ The device appeared with:
 - Device type: Workstation
 
 This confirmed that the endpoint had successfully registered in the Defender portal.
+
+### Evidence – Device Verification
+
+The Defender portal showed the device as Active and Onboarded.
+
+![Microsoft Defender device onboarding verification](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
 
 ## 4. Implementation Outcome
 
