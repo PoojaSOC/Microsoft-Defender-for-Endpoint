@@ -19,44 +19,46 @@ My objectives were to:
 - Document technical challenges and recommendations.
 
 
+
 ## Endpoint Onboarding Workflow
 
 The following flowchart illustrates the onboarding and validation process I followed during my practical lab implementation.
 
 ```mermaid
-flowchart TD
-    A["Windows Pilot Endpoint"] --> B["Review Prerequisites"]
-    B --> C{"Prerequisites Ready?"}
+flowchart LR
+    A["Windows Pilot Device"] --> B["Check Prerequisites"]
+    B --> C{"Ready?"}
 
-    C -->|No| D["Troubleshoot Windows Components"]
+    C -->|No| D["Troubleshoot"]
     D --> B
 
     C -->|Yes| E["Select Onboarding Method"]
     E --> F["Run Onboarding Script"]
 
-    F --> G{"Onboarding Successful?"}
+    F --> G{"Successful?"}
 
-    G -->|No| H["Investigate Errors and Permissions"]
+    G -->|No| H["Resolve Errors"]
     H --> F
 
-    G -->|Yes| I["Microsoft Defender Portal"]
+    G -->|Yes| I["Defender Portal"]
 
-    I --> J["Verify Device Inventory"]
-    J --> K["Check Onboarding Status"]
-    K --> L["Verify Device Health"]
+    I --> J["Check Device Inventory"]
+    J --> K["Verify Onboarding"]
+    K --> L["Check Device Health"]
 
-    L --> M{"Device Active and Onboarded?"}
+    L --> M{"Active and Onboarded?"}
 
-    M -->|No| N["Investigate Device Reporting"]
-    M -->|Yes| O["Perform Safe EICAR Detection Test"]
+    M -->|No| N["Investigate Reporting"]
+    M -->|Yes| O["EICAR Detection Test"]
 
-    O --> P["Document Results and Evidence"]
+    O --> P["Record Results"]
 
     style A fill:#0078D4,color:#ffffff
     style I fill:#663399,color:#ffffff
     style O fill:#166534,color:#ffffff
     style P fill:#166534,color:#ffffff
 ```
+
 
 ## 3. Pilot Environment
 
