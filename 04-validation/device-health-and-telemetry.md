@@ -1,0 +1,71 @@
+# Device Health and Telemetry Validation
+
+## 1. Purpose
+
+After onboarding the Windows endpoint, I reviewed its health information in Microsoft Defender for Endpoint.
+
+The purpose was to check whether the device appeared active in the Defender portal and understand the importance of endpoint sensor health and security telemetry.
+
+## 2. Device Health Check
+
+I opened the Microsoft Defender portal and reviewed the device information.
+
+The portal displayed:
+
+| Item | Observed result |
+|---|---|
+| Device type | Workstation |
+| Onboarding status | Onboarded |
+| Health state | Active |
+| Operating system | Windows 10 64-bit |
+| Domain | Workgroup |
+
+The Active health state indicated that the device was reported as active in the portal.
+
+## 3. Endpoint Service Observations
+
+During the initial diagnostics, I observed that the Sense and WinDefend services were stopped.
+
+After preparing and onboarding the endpoint, I checked the device information in the Defender portal.
+
+I understand that a device showing as Onboarded does not, by itself, prove that every protection component is healthy or that all expected telemetry is being received.
+
+## 4. Why Device Health and Telemetry Matter
+
+Device health helps security teams understand whether an endpoint is communicating with the security platform.
+
+Telemetry provides information about endpoint activity, which can help security analysts:
+
+- Investigate suspicious activity.
+- Review security events.
+- Identify possible threats.
+- Understand endpoint behaviour.
+- Support incident investigations.
+
+## 5. Further Validation
+
+The following checks require separate evidence before they can be marked as completed:
+
+- Confirm the current Microsoft Defender sensor service status.
+- Review device timeline events.
+- Confirm that expected security telemetry is available.
+- Review device alerts and recommendations.
+
+I will record these checks when the relevant results are available.
+
+## 6. Outcome
+
+I confirmed that the onboarded device appeared in the Defender portal with an Active health state.
+
+Additional sensor and telemetry checks remain separate validation activities.
+
+## 7. Related Documentation
+
+- [Pre-Onboarding Diagnostics](../03-implementation/pre-onboarding-diagnostics.md)
+- [Onboarding Validation](onboarding-validation.md)
+- [Expected vs Actual Results](expected-vs-actual-results.md)
+- [Evidence Register](evidence.md)
+
+---
+
+*This document distinguishes the device health information observed in the portal from additional sensor and telemetry checks that require verification.*
