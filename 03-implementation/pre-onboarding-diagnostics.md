@@ -33,6 +33,12 @@ I used the Windows DISM capability installation process to add the Microsoft Def
 
 I also checked the onboarding package and prepared the local onboarding script.
 
+### Evidence – Group Policy Configuration
+
+The Group Policy settings showed that the policy to turn off Microsoft Defender Antivirus was enabled. I identified this as a configuration issue during troubleshooting.
+
+![Microsoft Defender Antivirus Group Policy setting](../screenshots-sanitised/scenario-1/06-Group-Policy-Defender-Antivirus-Disabled.png)
+
 ## 4. Administrative Privileges Issue
 
 When I first ran the onboarding script, it reported an insufficient privileges issue.
