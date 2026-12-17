@@ -49,16 +49,20 @@ The cybersecurity team is responsible for monitoring the pilot and reviewing its
 The following flowchart illustrates the onboarding and validation process I followed during my practical lab implementation.
 
 ```mermaid
+
 flowchart TD
-    A["Prepare Windows Endpoint"] --> B["Check Onboarding Prerequisites"]
+    A["Prepare Windows Endpoint"] --> B["Check Prerequisites"]
     B --> C["Prepare Defender Components"]
     C --> D["Download Onboarding Package"]
     D --> E["Run Onboarding Script"]
     E --> F["Verify Device in Defender Portal"]
-    F --> G["Check Onboarding Status"]
-    G --> H["Review Device Health"]
-    H --> I["Perform EICAR Detection Test"]
-    I --> J["Record Results and Evidence"]
+    F --> G["Check Device Health"]
+    G --> H["Perform EICAR Test"]
+    H --> I["Record Results and Evidence"]
+
+    classDef process fill:#e8e5ff,stroke:#7563c7,color:#252044,stroke-width:1.5px
+    class A,B,C,D,E,F,G,H,I process
+
 ```
 
 ## 6. Pilot Environment
