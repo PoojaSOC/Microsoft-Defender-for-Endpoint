@@ -50,7 +50,29 @@ I followed these security considerations during the exercise:
 - Verify the device status in the Defender portal.
 - Use a controlled test to check threat detection.
 
-## 6. Items Requiring Further Validation
+## 6. Advanced Feature Configuration
+
+During the lab, I reviewed the following Microsoft Defender advanced features and recorded their configuration status.
+
+### Intune Connection
+![Intune connection status](../screenshots-sanitised/scenario-1/06.1-Intune-Connection-Disabled.png)
+
+### Authenticated Telemetry
+![Authenticated telemetry status](../screenshots-sanitised/scenario-1/06.2-Authenticated-Telemetry-Initial-Status.png)
+
+### EDR in Block Mode
+![EDR block mode status](../screenshots-sanitised/scenario-1/06.3-EDR-Block-Mode-Disabled.png)
+
+### Live Response
+![Live Response status](../screenshots-sanitised/scenario-1/06.4-Live-Response-Disabled.png)
+
+### Tamper Protection
+![Tamper Protection status](../screenshots-sanitised/scenario-1/06.5-Tamper-Protection-Enabled.png)
+
+### Preview Features
+![Preview features status](../screenshots-sanitised/scenario-1/06.6-Preview-Features-Initial-Status.png)
+
+## 7. Items Requiring Further Validation
 
 The following items should be checked and documented separately before treating the endpoint as fully protected:
 
@@ -60,7 +82,7 @@ The following items should be checked and documented separately before treating 
 - Review available security alerts and device telemetry.
 - Complete the planned offboarding and recovery validation, if required.
 
-## 7. Related Documentation
+## 8. Related Documentation
 
 - [Onboarding Steps](onboarding-steps.md)
 - [Onboarding Method](../02-design/onboarding-method.md)
