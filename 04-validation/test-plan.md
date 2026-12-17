@@ -26,6 +26,7 @@ The main objectives were to:
 | TC04 | Check device health state | Device displays an Active health state |
 | TC05 | Perform a safe detection test | Microsoft Defender detects the test file |
 | TC06 | Review protection settings | Selected protection settings are turned on |
+| TC07 | Check Defender sensor and antivirus status | Sense service is running and antivirus protection is enabled |
 
 ## 4. Test Environment
 
@@ -43,6 +44,7 @@ I used the following approach:
 4. Reviewed its onboarding status and health state.
 5. Performed a safe detection test using the EICAR test file.
 6. Reviewed the protection settings used during the exercise.
+7. Checked the Defender sensor service and antivirus protection status using PowerShell.
 
 ## 6. Test Evidence
 
