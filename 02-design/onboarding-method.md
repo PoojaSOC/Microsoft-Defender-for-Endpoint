@@ -56,6 +56,10 @@ The portal showed the Windows device with an **Onboarded** status and an **Activ
 
 Further validation and supporting evidence will be documented in the [Validation](../04-validation/test-plan.md) and [Evidence](../04-validation/evidence.md) documents.
 
+### Evidence – Endpoint Onboarding Verification
+
+![Microsoft Defender Device Inventory showing WIN1 Active and Onboarded](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
+
 ## 7. Related Documentation
 
 - [Pilot Design](pilot-design.md)
