@@ -32,9 +32,13 @@ The onboarding script displayed the following success message:
 
 **Successfully onboarded machine to Microsoft Defender for Endpoint.**
 
+![Successful Microsoft Defender for Endpoint onboarding](../screenshots-sanitised/scenario-1/03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png)
+
 I also confirmed that the device appeared in the Defender portal with an Onboarded status.
 
 Both checks supported the successful completion of the onboarding process.
+
+![Device onboarding and health status in Microsoft Defender portal](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
 
 ## 5. Outcome
 
