@@ -33,6 +33,8 @@ My objectives were to:
 
 The assigned user and proposed device tag represent design details and are not claimed as verified configuration unless supported by lab evidence.
 
+![Windows pilot device identification](../screenshots-sanitised/scenario-1/05-WIN1-Device-Identification.png)
+
 ### Evidence – Actual Lab Device
 
 The Microsoft Defender portal confirmed that the actual lab device was WIN1, with an Active health state and Onboarded status.
@@ -83,6 +85,8 @@ flowchart TD
 | Administration | Windows PowerShell |
 | Supporting Tool | DISM |
 | Validation | Defender portal and EICAR test |
+
+![WIN11-SOC-01 Windows virtual machine running](../screenshots-sanitised/scenario-1/02-WIN11-SOC-01-VM-Running.png)
 
 ## 7. Pilot Design Decisions
 
