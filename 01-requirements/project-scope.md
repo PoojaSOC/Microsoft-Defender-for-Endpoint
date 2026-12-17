@@ -72,6 +72,12 @@ This was a controlled training lab, not a production deployment.
 
 The results demonstrate the practical onboarding and testing activities completed in the lab. They do not establish that all enterprise endpoint protection controls are fully configured or that the environment is ready for production deployment.
 
+### Evidence – EICAR Threat Detection
+
+Microsoft Defender detected and prevented the EICAR test file. The detection events were recorded in the Defender device timeline.
+
+![EICAR threat detection in Microsoft Defender](../screenshots-sanitised/scenario-1/07-WIN11-SOC-01-EICAR-MDE-Timeline-Detection.png)
+
 ## 7. Related Documentation
 
 - [Business Requirements](business-requirements.md)
