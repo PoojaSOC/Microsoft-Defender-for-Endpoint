@@ -68,7 +68,25 @@ I confirmed that the device showed an Onboarded status and an Active health stat
 
 I learned the importance of checking the result in the security management portal after running an onboarding script.
 
-## 6. Key Lessons Learned
+## 6. Challenge 5 – Group Policy Configuration
+
+### Issue
+
+During troubleshooting, I reviewed the Windows Group Policy setting related to Microsoft Defender Antivirus.
+
+The policy named "Turn off Microsoft Defender Antivirus" was shown as Enabled.
+
+![Windows Group Policy Defender Antivirus setting](../screenshots-sanitised/scenario-1/06-Group-Policy-Defender-Antivirus-Disabled.png)
+
+### Troubleshooting
+
+I recorded the policy configuration and considered its potential impact on Defender antivirus protection.
+
+### Learning
+
+I learned that Group Policy settings can affect endpoint security configuration and should be reviewed when troubleshooting Microsoft Defender issues.
+
+## 7. Key Lessons Learned
 
 Through this practical exercise, I improved my understanding of:
 
@@ -80,13 +98,13 @@ Through this practical exercise, I improved my understanding of:
 - Safe antivirus detection testing.
 - The importance of evidence collection and validation.
 
-## 7. Conclusion
+## 8. Conclusion
 
 The challenges I encountered helped me develop practical troubleshooting skills.
 
 I learned that successful endpoint onboarding involves preparation, configuration, troubleshooting and verification.
 
-## 8. Related Documentation
+## 9. Related Documentation
 
 - [Pre-Onboarding Diagnostics](../03-implementation/pre-onboarding-diagnostics.md)
 - [Onboarding Steps](../03-implementation/onboarding-steps.md)
