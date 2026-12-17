@@ -28,6 +28,8 @@ Examples include:
 - Group Policy.
 - Microsoft Configuration Manager.
 
+  ![Microsoft Defender for Endpoint onboarding options](../screenshots-sanitised/scenario-1/02-MDE-Onboarding-Options.png)
+
 For this practical exercise, I used the local script method rather than deploying onboarding across multiple devices.
 
 ## 4. Why This Method Was Appropriate
