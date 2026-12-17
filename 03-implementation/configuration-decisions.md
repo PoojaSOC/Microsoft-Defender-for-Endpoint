@@ -1,0 +1,66 @@
+# Configuration Decisions
+
+## 1. Overview
+
+During this practical exercise, I reviewed the endpoint configuration and completed the Microsoft Defender for Endpoint onboarding process.
+
+This document records the configuration decisions and settings I worked with during the controlled lab.
+
+## 2. Endpoint Configuration
+
+I used a Windows virtual machine as the pilot endpoint.
+
+The device was onboarded using the local onboarding script supplied for the lab.
+
+After onboarding, I checked the device information in the Microsoft Defender portal.
+
+## 3. Microsoft Defender Protection Settings
+
+I enabled or checked the following Windows security settings during the exercise:
+
+| Security setting | Lab status |
+|---|---|
+| Real-time protection | Turned on |
+| Cloud-delivered protection | Turned on |
+| Automatic sample submission | Turned on |
+
+These settings help Microsoft Defender detect and respond to potential threats.
+
+## 4. Onboarding Configuration
+
+I used the local onboarding script rather than deploying the configuration across multiple devices.
+
+This kept the exercise limited to the selected pilot endpoint.
+
+The onboarding script required sufficient administrative privileges to complete successfully.
+
+## 5. Security Decisions
+
+I followed these security considerations during the exercise:
+
+- Limit onboarding to the authorised lab endpoint.
+- Keep onboarding keys and deployment packages confidential.
+- Avoid sharing sensitive tenant or subscription information.
+- Verify the device status in the Defender portal.
+- Use a controlled test to check threat detection.
+
+## 6. Items Requiring Further Validation
+
+The following items should be checked and documented separately before treating the endpoint as fully protected:
+
+- Confirm the final endpoint protection configuration.
+- Review the device's security recommendations.
+- Confirm the device tag and criticality settings, if required by the lab.
+- Review available security alerts and device telemetry.
+- Complete the planned offboarding and recovery validation, if required.
+
+## 7. Related Documentation
+
+- [Onboarding Steps](onboarding-steps.md)
+- [Onboarding Method](../02-design/onboarding-method.md)
+- [Test Plan](../04-validation/test-plan.md)
+- [Evidence](../04-validation/evidence.md)
+
+---
+
+*This document records the settings and decisions observed during the training lab. Items requiring further validation are not presented as completed work.*
