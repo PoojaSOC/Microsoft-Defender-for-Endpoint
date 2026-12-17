@@ -45,12 +45,11 @@ I also learned the importance of reviewing detection results rather than assumin
 
 ## 7. Evidence
 
-A sanitised screenshot of the detection result will be added to:
+Microsoft Defender detected the EICAR test file and recorded the detection event in the device timeline.
 
-`screenshots-sanitised/`
+![EICAR threat detection in Microsoft Defender](../screenshots-sanitised/scenario-1/07-WIN11-SOC-01-EICAR-MDE-Timeline-Detection.png)
 
-The screenshot will be referenced in the [Evidence Register](evidence.md).
-
+The screenshot provides supporting evidence of the antivirus detection observed during the lab.
 ## 8. Related Documentation
 
 - [Test Plan](test-plan.md)
