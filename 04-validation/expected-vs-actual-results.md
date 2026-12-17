@@ -16,6 +16,7 @@ This document compares the expected outcomes with the results I observed during 
 | TC04 | Check device health | Device displays Active | Portal displayed Active | Passed |
 | TC05 | Perform safe EICAR test | Defender detects the test file | Microsoft Defender detected a threat during the test | Passed |
 | TC06 | Review protection settings | Selected protection settings are enabled | Real-time protection, cloud-delivered protection and automatic sample submission were turned on | Passed |
+| TC07 | Check Defender sensor and antivirus status | Sensor and antivirus services are running | Sense service was Running, AMRunningMode was Normal, and antivirus and real-time protection were enabled | Passed |
 
 ## 3. Key Observations
 
