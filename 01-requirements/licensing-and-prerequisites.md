@@ -55,6 +55,12 @@ The script subsequently reported:
 
 I then checked the device in the Defender portal and confirmed that it appeared with an Onboarded status and Active health state.
 
+### Evidence – Successful Microsoft Defender Onboarding
+
+The onboarding script completed successfully and confirmed that the machine was onboarded to Microsoft Defender for Endpoint.
+
+![Microsoft Defender for Endpoint onboarding success](../screenshots-sanitised/scenario-1/03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png)
+
 ## 5. Important Security Considerations
 
 During the implementation, I treated the onboarding package and access key as confidential.
