@@ -16,14 +16,14 @@ Screenshots will be added after checking that sensitive information has been hid
 
 ## 3. Evidence Register
 
-| Evidence ID | Evidence description | Screenshot filename | Status |
+| **Evidence ID** | **Evidence description** | **Screenshot filename** | **Status** |
 |---|---|---|---|
-| EV01 | Successful Microsoft Defender onboarding script | `03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png` | To be uploaded |
-| EV02 | Device visible in Microsoft Defender portal | To be added | To be uploaded |
-| EV03 | Device onboarding status showing Onboarded | To be added | To be uploaded |
-| EV04 | Device health state showing Active | To be added | To be uploaded |
-| EV05 | EICAR safe detection test result | To be added | To be uploaded |
-| EV06 | Microsoft Defender protection settings | To be added | To be uploaded |
+| EV01 | Successful Microsoft Defender onboarding script | `03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png` | Collected |
+| EV02 | Device visible in Microsoft Defender portal | `06-WIN1-Onboarding-and-Sensor-Health.png` | Collected |
+| EV03 | Device onboarding status showing Onboarded | `06-WIN1-Onboarding-and-Sensor-Health.png` | Collected |
+| EV04 | Device health state showing Active | `06-WIN1-Onboarding-and-Sensor-Health.png` | Collected |
+| EV05 | EICAR safe detection test result | `07-WIN11-SOC-01-EICAR-MDE-Timeline-Detection.png` | Collected |
+| EV06 | Microsoft Defender sensor and antivirus status | `09-WIN11-SOC-01-Sensor-and-Antivirus-Verification.png` | Collected |
 
 ## 4. Evidence Handling and Security
 
