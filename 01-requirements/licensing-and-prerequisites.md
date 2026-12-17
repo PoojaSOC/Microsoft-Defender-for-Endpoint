@@ -24,6 +24,8 @@ I considered the following requirements:
 
 **Licensing consideration:** I did not assume that every advanced Defender feature was available in the training tenant. Feature availability and licensing would need to be checked before a production deployment.
 
+![Microsoft 365 licensing overview](../screenshots-sanitised/scenario-1/01-M365-Licensing-Overview.png)
+
 ## 3. Windows Endpoint Prerequisites
 
 Before onboarding, I considered the following technical requirements:
