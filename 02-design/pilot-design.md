@@ -29,9 +29,16 @@ My objectives were to:
 | Proposed Device Tag | MDE-PILOT-SOC |
 | Environment | Pro Trainers Hub training lab |
 
-**Practical implementation note:** The assignment identifies WIN11-SOC-01 as the primary device. However, the Defender portal information recorded during my practical exercise displayed the device name as WIN1 and reported Windows 10, version 22H2, build 19045.2846. I have retained this distinction in my documentation.
+**Practical Implementation Note:** The assignment identified WIN11-SOC-01 as the design reference device. However, the Defender portal displayed the actual lab device as WIN1, running Windows 10 (22H2, build 19045.2846). This difference is documented to distinguish the planned configuration from the observed lab environment.
 
-The assigned user and proposed device tag are design details and should not be treated as confirmed configuration unless verified in the lab.
+The assigned user and proposed device tag represent design details and are not claimed as verified configuration unless supported by lab evidence.
+
+### Evidence – Actual Lab Device
+
+The Microsoft Defender portal confirmed that the actual lab device was WIN1, with an Active health state and Onboarded status.
+
+![Microsoft Defender device inventory showing WIN1 as Active and Onboarded](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
+
 
 ## 4. Ownership Model
 
