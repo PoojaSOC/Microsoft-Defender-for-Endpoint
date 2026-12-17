@@ -28,6 +28,12 @@ I used the Microsoft Defender for Endpoint pilot to demonstrate how these challe
 | BR-06 | Troubleshooting | Onboarding issues investigated and resolved |
 | BR-07 | Security improvement | Recommendations documented for future deployment |
 
+### Evidence – Successful Endpoint Onboarding
+
+The Microsoft Defender Device Inventory confirms that the pilot endpoint WIN1 was successfully onboarded. The sensor health state is Active, and the onboarding status is Onboarded.
+
+![Microsoft Defender Device Inventory](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
+
 ## 4. Practical Implementation Observations
 
 During my practical lab work, I identified several issues that needed to be resolved before onboarding could be completed.
