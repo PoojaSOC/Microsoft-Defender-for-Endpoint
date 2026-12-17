@@ -41,6 +41,17 @@ A controlled pilot was conducted to demonstrate endpoint onboarding and security
 - `06-lessons-learned/` – Troubleshooting and future improvements.
 - `screenshots-sanitised/` – Sanitised project evidence.
 
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Onboarding Steps](03-implementation/onboarding-steps.md) | Practical endpoint onboarding process |
+| [Onboarding Validation](04-validation/onboarding-validation.md) | Portal verification and onboarding results |
+| [Detection Test](04-validation/detection-test.md) | Safe EICAR antivirus detection test |
+| [Device Health and Telemetry](04-validation/device-health-and-telemetry.md) | Sensor and endpoint health checks |
+| [Expected vs Actual Results](04-validation/expected-vs-actual-results.md) | Validation results |
+| [Security Recommendations](05-remediation/security-recommendations.md) | Recommended security improvements |
+
 ## Verified Outcomes
 
 - Endpoint onboarding script completed successfully.
@@ -48,6 +59,8 @@ A controlled pilot was conducted to demonstrate endpoint onboarding and security
 - Onboarding status displayed as Onboarded.
 - Device health state displayed as Active.
 - Microsoft Defender detected the EICAR antivirus test.
+- Defender sensor service was verified as Running.
+- Antivirus and real-time protection were verified as enabled.
 
 ## Security and Confidentiality
 
@@ -56,3 +69,11 @@ All work was completed in an authorised training lab environment.
 Confidential information, tenant identifiers, subscription IDs, access keys and onboarding packages are excluded from this repository.
 
 This project is for educational and professional development purposes.
+
+## Future Work
+
+- Continue with Scenario 2 – Endpoint Protection.
+- Explore Microsoft Defender XDR investigations.
+- Develop further skills in endpoint monitoring and incident response.
+
+Scenario 2 will be documented separately after completion and validation.
