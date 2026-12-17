@@ -31,6 +31,7 @@ Automatic sample submission can help Microsoft analyse suspicious files.
 Security teams should regularly review endpoint health information in Microsoft Defender.
 
 **Recommendation:** Investigate devices that show inactive, unhealthy or unexpected status.
+During the lab, I verified that the endpoint displayed an Active health state and later checked the Defender sensor and antivirus status.
 
 ### 2.5 Review Security Alerts and Telemetry
 
