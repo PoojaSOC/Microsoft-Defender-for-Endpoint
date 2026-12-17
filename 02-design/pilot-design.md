@@ -24,40 +24,41 @@ My objectives were to:
 
 The following flowchart illustrates the onboarding and validation process I followed during my practical lab implementation.
 
-```mermaid
-flowchart LR
-    A["Windows Pilot Device"] --> B["Check Prerequisites"]
-    B --> C{"Ready?"}
 
-    C -->|No| D["Troubleshoot"]
+```mermaid
+flowchart TD
+    A["Windows Pilot Device"] --> B["Review Prerequisites"]
+
+    B --> C{"Prerequisites Ready?"}
+
+    C -->|No| D["Troubleshoot Windows Components"]
     D --> B
 
     C -->|Yes| E["Select Onboarding Method"]
-    E --> F["Run Onboarding Script"]
 
-    F --> G{"Successful?"}
+    E --> F["Execute Onboarding Script"]
 
-    G -->|No| H["Resolve Errors"]
+    F --> G{"Onboarding Successful?"}
+
+    G -->|No| H["Investigate Errors and Permissions"]
     H --> F
 
-    G -->|Yes| I["Defender Portal"]
+    G -->|Yes| I["Microsoft Defender Portal"]
 
-    I --> J["Check Device Inventory"]
-    J --> K["Verify Onboarding"]
+    I --> J["Verify Device Inventory"]
+    J --> K["Confirm Onboarded Status"]
     K --> L["Check Device Health"]
 
-    L --> M{"Active and Onboarded?"}
+    L --> M["Perform EICAR Detection Test"]
 
-    M -->|No| N["Investigate Reporting"]
-    M -->|Yes| O["EICAR Detection Test"]
-
-    O --> P["Record Results"]
+    M --> N["Document Results and Evidence"]
 
     style A fill:#0078D4,color:#ffffff
     style I fill:#663399,color:#ffffff
-    style O fill:#166534,color:#ffffff
-    style P fill:#166534,color:#ffffff
+    style M fill:#166534,color:#ffffff
+    style N fill:#166534,color:#ffffff
 ```
+
 
 
 ## 3. Pilot Environment
