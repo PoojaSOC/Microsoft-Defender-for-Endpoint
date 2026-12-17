@@ -26,6 +26,12 @@ I enabled or checked the following Windows security settings during the exercise
 
 These settings help Microsoft Defender detect and respond to potential threats.
 
+### Evidence – Microsoft Defender Protection Settings
+
+The screenshot below shows the antivirus protection settings enabled during my practical lab exercise.
+
+![Microsoft Defender protection settings](../screenshots-sanitised/scenario-1/09-Defender-Protection-Settings.png)
+
 ## 4. Onboarding Configuration
 
 I used the local onboarding script rather than deploying the configuration across multiple devices.
