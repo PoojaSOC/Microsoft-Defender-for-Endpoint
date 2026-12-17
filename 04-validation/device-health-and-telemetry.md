@@ -30,6 +30,12 @@ After preparing and onboarding the endpoint, I checked the device information in
 
 I understand that a device showing as Onboarded does not, by itself, prove that every protection component is healthy or that all expected telemetry is being received.
 
+After preparing and onboarding the endpoint, I checked the device information in the Defender portal.
+
+![Microsoft Defender sensor and antivirus status verification](../screenshots-sanitised/scenario-1/09-WIN11-SOC-01-Sensor-and-Antivirus-Verification.png)
+
+I understand that a device showing as Onboarded does not, by itself, prove that every protection component is healthy or that all expected telemetry is being received.
+
 ## 4. Why Device Health and Telemetry Matter
 
 Device health helps security teams understand whether an endpoint is communicating with the security platform.
