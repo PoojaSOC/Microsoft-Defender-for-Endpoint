@@ -10,9 +10,9 @@ These improvements would help me build on the onboarding experience and develop 
 
 ### 2.1 Complete Device Health Validation
 
-I would like to investigate the endpoint sensor status in more detail.
+I verified that the Sense service was running and that Microsoft Defender antivirus and real-time protection were enabled.
 
-This includes reviewing the relevant services and confirming that the endpoint is reporting the expected information to Microsoft Defender.
+I would like to extend this validation by reviewing endpoint telemetry and confirming that expected security information continues to reach Microsoft Defender.
 
 ### 2.2 Improve Security Monitoring
 
