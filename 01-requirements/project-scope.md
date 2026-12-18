@@ -25,6 +25,8 @@ The following activities were included in my Scenario 1 implementation:
 | Safe detection test | Perform EICAR antivirus detection testing |
 | Protection settings | Enable selected antivirus protection settings |
 | Documentation | Record implementation results and evidence |
+| Advanced feature review | Review Defender advanced feature settings and record their status |
+| Offboarding and recovery | Perform endpoint offboarding and re-onboarding validation |
 
 ## 3. Out-of-Scope Activities
 
@@ -63,6 +65,8 @@ I considered the following outcomes important for evaluating the pilot:
 4. The device health state displays Active.
 5. Microsoft Defender detects the authorised EICAR test.
 6. Implementation activities and limitations are documented accurately.
+7. Advanced Defender feature settings are reviewed and documented.
+8. Endpoint offboarding and recovery activities are tested and documented.
 
 The onboarding and EICAR detection outcomes were observed during my lab work and are supported by the practical results recorded for this project.
 
