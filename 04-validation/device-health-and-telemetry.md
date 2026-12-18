@@ -36,6 +36,10 @@ After preparing and onboarding the endpoint, I checked the device information in
 
 I understand that a device showing as Onboarded does not, by itself, prove that every protection component is healthy or that all expected telemetry is being received.
 
+### Evidence – Cloud Communication Verification
+
+![Microsoft Defender cloud communication verified](../screenshots-sanitised/scenario-1/10-WIN11-SOC-01-Cloud-Communication-Verified.png)
+
 ## 4. Why Device Health and Telemetry Matter
 
 Device health helps security teams understand whether an endpoint is communicating with the security platform.
@@ -50,14 +54,19 @@ Telemetry provides information about endpoint activity, which can help security 
 
 ## 5. Further Validation
 
-The following checks require separate evidence before they can be marked as completed:
+I performed a Microsoft Defender Quick Scan to check the endpoint for potential threats.
 
-- Confirm the current Microsoft Defender sensor service status.
+The quick scan completed successfully, and no threats were detected.
+
+### Evidence – Microsoft Defender Quick Scan
+
+![Microsoft Defender quick scan results](../screenshots-sanitised/scenario-1/03-WIN1-Defender-Quick-Scan-Results.png)
+
+The following checks require further validation:
+
 - Review device timeline events.
 - Confirm that expected security telemetry is available.
 - Review device alerts and recommendations.
-
-I will record these checks when the relevant results are available.
 
 ## 6. Outcome
 
