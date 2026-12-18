@@ -12,6 +12,12 @@ I opened the Microsoft Defender portal and navigated to the device inventory.
 
 I located the Windows pilot device and reviewed its device information.
 
+### Evidence – Device Inventory Before Onboarding
+
+This screenshot shows the device before it was onboarded to Microsoft Defender for Endpoint.
+
+![Device inventory before onboarding](../screenshots-sanitised/scenario-1/01-device-inventory-before-onboarding.png)
+
 ## 3. Validation Results
 
 The Defender portal displayed the following information:
@@ -26,6 +32,9 @@ The Defender portal displayed the following information:
 | Onboarding status | Onboarded |
 | Health state | Active |
 
+### Evidence – Device Inventory After Onboarding
+
+![Microsoft Defender device inventory showing onboarded device](../screenshots-sanitised/scenario-1/04-WIN11-SOC-01-Device-Inventory-Onboarded.png)
 ## 4. Onboarding Confirmation
 
 The onboarding script displayed the following success message:
@@ -39,6 +48,10 @@ I also confirmed that the device appeared in the Defender portal with an Onboard
 Both checks supported the successful completion of the onboarding process.
 
 ![Device onboarding and health status in Microsoft Defender portal](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
+
+### Evidence – Onboarding Status Verification
+
+![Microsoft Defender onboarding status verified](../screenshots-sanitised/scenario-1/05-WIN1-MDE-Onboarding-Status-Verified.png)
 
 ## 5. Outcome
 
