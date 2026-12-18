@@ -48,6 +48,10 @@ This confirmed that the endpoint had successfully returned to the Defender envir
 
 ![Microsoft Defender device recovery status](../screenshots-sanitised/scenario-1/08.3-WIN11-SOC-01-MDE-Recovery-Active-Onboarded.png)
 
+### Evidence – Offboarding Status Verification
+
+![Microsoft Defender offboarding success and verification](../screenshots-sanitised/scenario-1/08-WIN11-SOC-01-MDE-Offboarding-Success-and-Verification.png)
+
 ## 6. Results
 
 The offboarding and recovery exercise helped demonstrate the endpoint lifecycle process in Microsoft Defender for Endpoint.
