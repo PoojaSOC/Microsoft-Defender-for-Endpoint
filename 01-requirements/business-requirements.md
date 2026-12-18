@@ -34,6 +34,12 @@ The Microsoft Defender Device Inventory confirms that the pilot endpoint WIN1 wa
 
 ![Microsoft Defender Device Inventory](../screenshots-sanitised/scenario-1/06-WIN1-Onboarding-and-Sensor-Health.png)
 
+### Evidence – Endpoint Protection Settings
+
+The selected Microsoft Defender protection settings were enabled during the practical exercise.
+
+![Microsoft Defender protection settings](../screenshots-sanitised/scenario-1/09-Defender-Protection-Settings.png)
+
 ## 4. Practical Implementation Observations
 
 During my practical lab work, I identified several issues that needed to be resolved before onboarding could be completed.
@@ -53,6 +59,8 @@ The portal displayed:
 
 I also performed an EICAR antivirus test, and Microsoft Defender detected a threat.
 
+![Microsoft Defender EICAR threat detection](../screenshots-sanitised/scenario-1/07-WIN11-SOC-01-EICAR-MDE-Timeline-Detection.png)
+
 These observations demonstrated the importance of checking endpoint prerequisites and validating the result through the Defender portal rather than relying only on the onboarding script output.
 
 ## 5. Expected Business Outcomes
@@ -65,6 +73,9 @@ Based on the requirements, I identified the following expected outcomes:
 - Better understanding of endpoint onboarding requirements.
 - Documented troubleshooting procedures.
 - Recommendations for improving endpoint security before production deployment.
+- Device successfully onboarded.
+- Endpoint protection settings enabled.
+- Safe antivirus detection demonstrated.
 
 ## 6. Practical Recommendations
 
