@@ -36,6 +36,7 @@ During implementation, I discovered that some Defender-related services were ini
 - The EICAR test would be used to demonstrate antivirus detection behaviour.
 - I would review the actual detection result rather than assume that a test had succeeded.
 - I would distinguish between a configuration being enabled and a security control being independently validated.
+- I would verify endpoint offboarding and re-onboarding results rather than assume that recovery was successful. 
 
 ## 6. Project Limitations
 
