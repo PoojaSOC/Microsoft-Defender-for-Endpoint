@@ -72,6 +72,9 @@ During the lab, I reviewed the following Microsoft Defender advanced features an
 ### Preview Features
 ![Preview features status](../screenshots-sanitised/scenario-1/06.6-Preview-Features-Initial-Status.png)
 
+### Advanced Features Configuration Review
+
+![Microsoft Defender advanced features configuration review](../screenshots-sanitised/scenario-1/09-MDE-Advanced-Features-Configuration-Review.png)
 ## 7. Items Requiring Further Validation
 
 The following items should be checked and documented separately before treating the endpoint as fully protected:
