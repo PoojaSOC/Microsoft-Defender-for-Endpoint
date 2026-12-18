@@ -50,6 +50,24 @@ Microsoft Defender detected the EICAR test file and recorded the detection event
 ![EICAR threat detection in Microsoft Defender](../screenshots-sanitised/scenario-1/07-WIN11-SOC-01-EICAR-MDE-Timeline-Detection.png)
 
 The screenshot provides supporting evidence of the antivirus detection observed during the lab.
+
+### Evidence – EICAR Threat Quarantined
+
+![Microsoft Defender EICAR threat quarantined](../screenshots-sanitised/scenario-1/06-WIN11-SOC-01-EICAR-Threat-Quarantined.png)
+
+### Evidence – EICAR Threat Detection Notification
+
+![Microsoft Defender EICAR threat detection notification](../screenshots-sanitised/scenario-1/10-EICAR-Threat-Detection-Notification.png)
+
+### Evidence – Defender Protection History
+
+![Microsoft Defender Protection History showing blocked threat](../screenshots-sanitised/scenario-1/11-Defender-Protection-History-Threat-Blocked.png)
+
+### Evidence – EICAR Threat Detection Details
+
+![Microsoft Defender EICAR threat detection details](../screenshots-sanitised/scenario-1/12-EICAR-Threat-Detection-Details.png)
+
+
 ## 8. Related Documentation
 
 - [Test Plan](test-plan.md)
