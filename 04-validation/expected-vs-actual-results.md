@@ -17,6 +17,9 @@ This document compares the expected outcomes with the results I observed during 
 | TC05 | Perform safe EICAR test | Defender detects the test file | Microsoft Defender detected a threat during the test | Passed |
 | TC06 | Review protection settings | Selected protection settings are enabled | Real-time protection, cloud-delivered protection and automatic sample submission were turned on | Passed |
 | TC07 | Check Defender sensor and antivirus status | Sensor and antivirus services are running | Sense service was Running, AMRunningMode was Normal, and antivirus and real-time protection were enabled | Passed |
+| TC08 | Perform endpoint offboarding | Endpoint is successfully offboarded | Offboarding process completed successfully in the lab | Passed |
+| TC09 | Perform endpoint re-onboarding | Endpoint can be onboarded again | Re-onboarding process completed successfully | Passed |
+| TC10 | Verify endpoint recovery | Device returns to Active and Onboarded status | Defender portal displayed Active health state and Onboarded status | Passed |
 
 ## 3. Key Observations
 
