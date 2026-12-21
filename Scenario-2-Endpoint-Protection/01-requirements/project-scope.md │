@@ -1,1 +1,55 @@
+# Project Scope
 
+## 1. Project Purpose
+
+The purpose of this project was to configure and assess Microsoft Defender endpoint security controls in a controlled pilot environment.
+
+The work focused on strengthening endpoint protection and understanding how security policies can be tested before wider deployment.
+
+## 2. In-Scope Activities
+
+The following activities were included:
+
+- Configure Microsoft Defender Antivirus protection.
+- Enable cloud-delivered protection and automatic sample submission.
+- Configure Network Protection in Audit mode.
+- Configure Potentially Unwanted Application protection in Block mode.
+- Select and configure seven Attack Surface Reduction rules in Audit mode.
+- Enable and verify Tamper Protection.
+- Review EDR in Block Mode and document the deployment decision.
+- Perform safe endpoint security testing.
+- Review Defender security events and device timeline.
+- Review exposure recommendations.
+- Prepare Audit-to-Block deployment decisions.
+- Document monitoring, exceptions and rollback considerations.
+
+## 3. Out-of-Scope Activities
+
+The following activities were not included:
+
+- Deployment across a production organisation.
+- Applying security policies to all corporate endpoints.
+- Enforcing all ASR rules in Block mode.
+- Enabling EDR in Block Mode.
+- Conducting real malware or destructive attack testing.
+- Making unapproved changes to production systems.
+- Implementing every recommendation from the exposure review.
+
+## 4. Pilot Scope
+
+| Item | Scope |
+|---|---|
+| Pilot device | WIN11-SOC-02 |
+| Security group | SG-MDE-Windows-Pilot |
+| Operating system | Windows 11 lab virtual machine |
+| Management platform | Microsoft Intune |
+| Security platform | Microsoft Defender for Endpoint |
+| ASR deployment | Seven rules in Audit mode |
+
+## 5. Project Boundaries
+
+All configurations and tests were performed within the available training lab environment.
+
+The project focused on practical configuration, validation, evidence collection and security decision-making.
+
+Recommendations for future enforcement were documented separately from controls actually implemented during the exercise.
