@@ -1,3 +1,4 @@
+
 # Microsoft Defender for Endpoint – Scenario 2: Endpoint Protection and Attack Surface Reduction
 
 ## 1. Project Overview
@@ -7,44 +8,6 @@ This project demonstrates the configuration, deployment and validation of endpoi
 The practical scenario was based on a fictional organisation, Contoso Professional Services, which wanted to strengthen Windows endpoint protection against ransomware, malicious Office documents, credential theft, unauthorised scripts and potentially unwanted applications.
 
 The project used a controlled pilot endpoint to configure and assess Microsoft Defender security controls.
-
-```mermaid
-flowchart TB
-    A["Microsoft Intune<br/>Policy Management"]
-
-    B["Security Group<br/>SG-MDE-Windows-Pilot"]
-    C["Antivirus Protection Policy"]
-    D["Attack Surface Reduction Policy<br/>7 Rules - Audit Mode"]
-
-    E["Pilot Endpoint<br/>WIN11-SOC-02"]
-    F["Endpoint Security Controls"]
-    G["Validation and Testing"]
-    H["Security Events and<br/>Device Timeline"]
-    I["Microsoft Defender for Endpoint<br/>Security Portal"]
-    J["Exposure Review and<br/>Remediation Planning"]
-
-    A --> B
-    A --> C
-    A --> D
-
-    B --> E
-    C --> E
-    D --> E
-
-    E --> F
-    F --> G
-    G --> H
-    H --> I
-    I --> J
-
-    I -.-> A
-
-    classDef blue fill:#e4f3fc,stroke:#b8d9ec,color:#174c70,stroke-width:1px
-    class A,B,C,D,E,F,G,H,I,J blue
-
-    linkStyle default stroke:#999,stroke-width:1px
-```
-
 
 ## 2. Project Objectives
 
@@ -75,10 +38,29 @@ The main objectives were to:
 | PUA protection | Block mode |
 | Network Protection | Audit mode |
 
+### 3.1 Lab Environment Evidence
+
+The following screenshots demonstrate the preparation of the pilot environment.
+
+**Windows 11 virtual machine deployment**
+
+![Windows 11 VM Deployment Success](screenshots-sanitised/05-WIN11-SOC-02-VM-Deployment-Success.png)
+
+**Pilot security group creation**
+
+![Pilot Security Group Created](screenshots-sanitised/01-SG-MDE-Windows-Pilot-Created.png)
+
+**Microsoft Defender onboarding success**
+
+![MDE Onboarding Success](screenshots-sanitised/08-WIN11-SOC-02-MDE-Onboarding-Success.png)
+
+**Device visible in Microsoft Defender inventory**
+
+![Defender Device Inventory](screenshots-sanitised/09-WIN11-SOC-02-Defender-Device-Inventory.png)
 
 ## 4. Learner Responsibilities and Scope Boundaries
 
-### Learner Responsibilities
+### 4.1 Learner Responsibilities
 
 My responsibilities during this practical project included:
 
@@ -93,14 +75,14 @@ My responsibilities during this practical project included:
 - Documenting configuration decisions, test results and limitations.
 - Preparing recommendations for monitoring, exceptions and rollback.
 
-### Scope Boundaries
+### 4.2 Scope Boundaries
 
-This project was conducted in a controlled lab environment using the Windows 11 pilot device `WIN11-SOC-02`.
+This project was conducted in a controlled lab environment using the Windows 11 pilot device WIN11-SOC-02.
 
 The scope included:
 
 - One pilot endpoint.
-- The `SG-MDE-Windows-Pilot` security group.
+- The SG-MDE-Windows-Pilot security group.
 - Microsoft Defender Antivirus and ASR policies.
 - Endpoint protection configuration and validation.
 - Security event review and evidence collection.
@@ -111,10 +93,9 @@ The ASR rules remained in Audit mode. EDR in Block Mode was not enabled. The Mic
 
 All findings and recommendations were based on the available lab evidence.
 
+## 5. Security Configuration and Implementation
 
-## 4.0. Security Configuration and Implementation
-
-### 4.0.1 Microsoft Defender Antivirus
+### 5.1 Microsoft Defender Antivirus
 
 Configured and verified Microsoft Defender Antivirus protection on the pilot endpoint.
 
@@ -126,19 +107,19 @@ Validation confirmed:
 - Antivirus running in Normal mode.
 - Tamper Protection enabled.
 
-### 4.2 Cloud-Delivered and Network Protection
+### 5.2 Cloud-Delivered and Network Protection
 
 Enabled cloud-delivered protection and automatic sample submission.
 
 Network Protection was configured in Audit mode to observe potential network-related activity before considering enforcement.
 
-### 4.3 Potentially Unwanted Application Protection
+### 5.3 Potentially Unwanted Application Protection
 
 Configured PUA protection in Block mode.
 
 Verified the PUA configuration using Microsoft Defender settings and PowerShell.
 
-### 4.4 Attack Surface Reduction Rules
+### 5.4 Attack Surface Reduction Rules
 
 Selected seven relevant ASR rules to help protect against common endpoint attack techniques.
 
@@ -154,15 +135,15 @@ The rules covered:
 
 The selected rules were deployed in Audit mode to observe their potential impact before enforcement.
 
-### 4.5 Tamper Protection and EDR in Block Mode
+### 5.5 Tamper Protection and EDR in Block Mode
 
 Enabled and verified Tamper Protection.
 
 EDR in Block Mode was left disabled in this lab. The decision and its applicability were documented rather than enabling a setting without a suitable deployment requirement.
 
-## 5. Validation and Testing
+## 6. Validation and Testing
 
-The following validation activities were performed on the pilot endpoint `WIN11-SOC-02`:
+The following validation activities were performed on the pilot endpoint WIN11-SOC-02:
 
 | Test | Result |
 |---|---|
@@ -179,11 +160,17 @@ The following validation activities were performed on the pilot endpoint `WIN11-
 | Defender timeline and events | Reviewed |
 | Incident review | No incident generated during the lab validation |
 
-**Validation limitation:** The Microsoft ASR demonstration tool was executed using the obfuscated-script demonstration. However, no matching ASR event for the selected rule was identified. Existing ASR audit events for another rule were also reviewed. This result was documented accurately rather than treated as a confirmed successful detection.
+### 6.1 Validation Limitation
 
-For detailed test cases, expected versus actual results and supporting evidence, see the [Endpoint Protection Validation Report](04-validation/07-endpoint-protection-validation.md).
+The Microsoft ASR demonstration tool was executed using the obfuscated-script demonstration. However, no matching ASR event for the selected rule was identified.
 
-## 6. Exposure Review and Remediation Planning
+Existing ASR audit events for another rule were also reviewed.
+
+This result was documented accurately rather than treated as a confirmed successful detection.
+
+For detailed test cases, expected versus actual results and supporting evidence, see the Endpoint Protection Validation Report.
+
+## 7. Exposure Review and Remediation Planning
 
 Reviewed Microsoft Defender security recommendations and considered their potential security impact.
 
@@ -197,7 +184,7 @@ Examples of recommendations reviewed included:
 
 Recommendations were assessed for security impact and potential remediation priority.
 
-## 7. Audit-to-Block Deployment Decisions
+## 8. Audit-to-Block Deployment Decisions
 
 The seven ASR rules were initially deployed in Audit mode.
 
@@ -210,7 +197,7 @@ The proposed approach was to:
 
 No ASR rules were changed to Block mode as part of this lab's documented deployment decision.
 
-## 8. Exception Management, Monitoring and Rollback
+## 9. Exception Management, Monitoring and Rollback
 
 A controlled deployment should include:
 
@@ -223,23 +210,23 @@ A controlled deployment should include:
 
 These controls help reduce disruption while maintaining endpoint security.
 
-## 9. Layered Endpoint Security Baseline
+## 10. Layered Endpoint Security Baseline
 
 This project demonstrated how multiple endpoint controls work together:
 
 | Security layer | Purpose |
 |---|---|
-| Microsoft Defender Antivirus | Detects and protects against malware |
-| Cloud-delivered protection | Uses cloud intelligence to improve threat protection |
-| Network Protection | Helps protect against malicious network destinations |
-| PUA protection | Blocks potentially unwanted applications |
-| ASR rules | Reduces common attack techniques |
-| Tamper Protection | Helps prevent unauthorised changes to security settings |
-| Monitoring and validation | Helps security teams assess endpoint security status |
+| Microsoft Defender Antivirus | Detects and protects against malware. |
+| Cloud-delivered protection | Uses cloud intelligence to improve threat protection. |
+| Network Protection | Helps protect against malicious network destinations. |
+| PUA protection | Blocks potentially unwanted applications. |
+| ASR rules | Reduces common attack techniques. |
+| Tamper Protection | Helps prevent unauthorised changes to security settings. |
+| Monitoring and validation | Helps security teams assess endpoint security status. |
 
 A layered security baseline provides multiple defensive controls rather than relying on antivirus protection alone.
 
-## 10. Skills and Learning Outcomes
+## 11. Skills and Learning Outcomes
 
 Through this practical project, I developed experience in:
 
@@ -255,7 +242,7 @@ Through this practical project, I developed experience in:
 - Security evidence collection and technical documentation.
 - Exception governance and rollback planning.
 
-## 11. Conclusion
+## 12. Conclusion
 
 This project provided practical experience in planning, configuring and validating Microsoft Defender endpoint security controls in a controlled pilot environment.
 
@@ -264,3 +251,19 @@ It strengthened my understanding of endpoint protection, attack surface reductio
 The project also demonstrated the importance of collecting evidence, identifying validation limitations and documenting security decisions before moving controls into enforcement.
 
 **Project status:** Scenario 2 practical configuration, validation and documentation completed, with the ASR demonstration limitation recorded.
+
+---
+
+## 13. Repository Documentation
+
+The supporting project documentation is organised into the following folders:
+
+| Folder | Contents |
+|---|---|
+| `01-requirements/` | Business requirements and project scope |
+| `02-design/` | Architecture and pilot security design |
+| `03-implementation/` | Antivirus, ASR, cloud and network protection configuration |
+| `04-validation/` | Baseline, validation test plan and test results |
+| `05-remediation/` | Security recommendations, enforcement decisions and rollback planning |
+| `06-lessons-learned/` | Lessons learned from the practical exercise |
+| `screenshots-sanitised/` | Sanitised screenshots and technical evidence |
