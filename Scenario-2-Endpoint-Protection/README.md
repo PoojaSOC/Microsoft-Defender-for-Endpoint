@@ -8,22 +8,22 @@ The practical scenario was based on a fictional organisation, Contoso Profession
 
 The project used a controlled pilot endpoint to configure and assess Microsoft Defender security controls.
 
+
 ```mermaid
 flowchart TD
-    A["Microsoft Defender for Endpoint Portal"]
+    A["Microsoft Defender for<br/>Endpoint Portal"]
 
     B["Microsoft Intune"]
-    C["Exposure Review and Recommendations"]
+    C["Exposure Review"]
 
     D["SG-MDE-Windows-Pilot"]
-    E["Antivirus Protection Policy"]
-    F["ASR Policy - 7 Rules in Audit Mode"]
+    E["Antivirus Protection<br/>Policy"]
+    F["ASR Policy<br/>7 Rules - Audit Mode"]
 
-    G["Pilot Endpoint - WIN11-SOC-02"]
-
-    H["Endpoint Security Controls"]
-    I["Validation and Safe Testing"]
-    J["Defender Security Events and Device Timeline"]
+    G["Pilot Endpoint<br/>WIN11-SOC-02"]
+    H["Endpoint Security<br/>Controls"]
+    I["Validation and<br/>Safe Testing"]
+    J["Defender Security Events<br/>and Device Timeline"]
 
     A --> B
     A --> C
@@ -41,9 +41,6 @@ flowchart TD
     I --> J
     J --> A
 ```
-
-
-
 ## 2. Project Objectives
 
 The main objectives were to:
