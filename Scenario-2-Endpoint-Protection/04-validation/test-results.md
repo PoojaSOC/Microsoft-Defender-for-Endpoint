@@ -31,18 +31,18 @@ The results below record the observed configuration and testing outcomes.
 | TC07 | PUA protection | Block mode configured | PUA protection was set to Block apps. Block downloads was OFF. | Configuration verified |
 | TC08 | Tamper Protection | Enabled | Tamper Protection was enabled. | Passed |
 | TC09 | Antivirus quick scan | Scan completes and results are recorded | Scan completed: 31,637 files scanned, 0 threats detected, in 34 seconds. | Passed |
-| TC10 | Safe ASR demonstration | Relevant ASR audit event recorded | The demonstration was performed, but a matching event for the selected rule was not confirmed. | Not confirmed |
+| TC10 | Safe ASR demonstration | Relevant ASR audit event recorded | No separate controlled ASR demonstration was performed. A matching event for a specific demonstration was therefore not confirmed. | Not performed |
 | TC11 | Defender security events | Available security events reviewed | Four Event ID 1122 ASR audit entries were identified, and ASR-related activity was visible in the device timeline. | Reviewed |
 | TC12 | Exposure recommendations | Available recommendations reviewed | Five security recommendations were reviewed and prioritised. | Completed |
 | TC13 | Incident and alert review | Review generated incidents and alerts | Defender Cases page showed zero incident cases during the review. | Reviewed – no incident found |
 
-## 4. ASR Validation Notes
+4. ASR Validation Notes
 
 Seven selected ASR rules were configured in Audit mode.
 
-PowerShell showed action value `2` for the selected rules, confirming the Audit configuration.
+PowerShell showed action value 2 for the selected rules, confirming the Audit configuration.
 
-The safe ASR demonstration did not produce a confirmed matching event for the selected rule. Therefore, successful detection was not claimed.
+Four Event ID 1122 ASR audit entries were identified, and ASR-related activity was visible in the Defender device timeline. These events were not treated as proof of a specific controlled demonstration.
 
 ## 5. Antivirus Scan Results
 
@@ -58,11 +58,17 @@ The Microsoft Defender Antivirus quick scan completed successfully.
 
 ## 6. Validation Limitations
 
-- ASR rules remained in Audit mode.
-- No incident was generated.
-- A specific controlled ASR demonstration was not performed.
-- The validation was conducted in a controlled lab environment.
-- The results do not represent a full production security assessment.
+ASR rules remained in Audit mode.
+
+No incident was generated during the review.
+
+A separate controlled ASR demonstration was not performed.
+
+No matching Network Protection event was observed.
+
+The validation was conducted in a controlled lab environment.
+
+The results do not represent a full production security assessment.
 
 ## 7. Overall Outcome
 
