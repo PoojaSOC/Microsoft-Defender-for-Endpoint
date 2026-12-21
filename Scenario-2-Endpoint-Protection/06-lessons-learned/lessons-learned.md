@@ -55,7 +55,15 @@ Further improvements could include:
 - Reviewing endpoint security recommendations after configuration changes.
 - Expanding pilot testing before considering production deployment.
 
-## 7. Conclusion
+
+## 7. Supporting Evidence
+
+The following screenshot shows the Attack Surface Reduction (ASR) rules configured in Audit mode. This supports the learning that security rules should be monitored and validated before moving to Block mode.
+
+![ASR Rules Audit Validation](../screenshots-sanitised/10-MDE-ASR-Rules-Audit-Validation.png)
+
+
+## 8. Conclusion
 
 Scenario 2 strengthened my practical understanding of endpoint protection, Microsoft Defender Antivirus, ASR policies, security monitoring and remediation planning.
 
