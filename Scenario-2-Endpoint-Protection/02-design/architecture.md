@@ -20,8 +20,49 @@ The design included the following components:
 | Antivirus Protection Policy | Configure Microsoft Defender Antivirus settings. |
 | ASR Policy | Apply seven selected Attack Surface Reduction rules. |
 
-The architecture diagram is available in the main [Scenario 2 README](https://github.com/PoojaSOC/Microsoft-Defender-for-Endpoint/blob/main/Scenario-2-Endpoint-Protection/README.md).
 
+## Architecture
+
+The pilot architecture shows how Microsoft Intune, the pilot security group, endpoint security policies and Microsoft Defender for Endpoint work together.
+
+For the full architecture diagram
+
+```mermaid
+flowchart TB
+    A["Microsoft Intune<br/>Policy Management"]
+
+    B["Security Group<br/>SG-MDE-Windows-Pilot"]
+    C["Antivirus Protection Policy"]
+    D["Attack Surface Reduction Policy<br/>7 Rules - Audit Mode"]
+
+    E["Pilot Endpoint<br/>WIN11-SOC-02"]
+    F["Endpoint Security Controls"]
+    G["Validation and Testing"]
+    H["Security Events and<br/>Device Timeline"]
+    I["Microsoft Defender for Endpoint<br/>Security Portal"]
+    J["Exposure Review and<br/>Remediation Planning"]
+
+    A --> B
+    A --> C
+    A --> D
+
+    B --> E
+    C --> E
+    D --> E
+
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    I --> J
+
+    I -.-> A
+
+    classDef blue fill:#e4f3fc,stroke:#b8d9ec,color:#174c70,stroke-width:1px
+    class A,B,C,D,E,F,G,H,I,J blue
+
+    linkStyle default stroke:#999,stroke-width:1px
+```
 ## 3. Policy Design
 
 Two endpoint security policies were prepared for the pilot:
