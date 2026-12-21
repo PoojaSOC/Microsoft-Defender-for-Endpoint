@@ -1,3 +1,4 @@
+
 # Microsoft Defender for Endpoint – Rollback and Recovery Plan
 
 ## 1. Objective
@@ -8,15 +9,15 @@ The plan aims to minimise operational disruption while maintaining appropriate e
 
 ## 2. Pilot Scope
 
-| Item | Details |
-|---|---|
-| Pilot device | `WIN11-SOC-02` |
-| Security group | `SG-MDE-Windows-Pilot` |
-| Management platform | Microsoft Intune |
-| Security platform | Microsoft Defender for Endpoint |
-| Antivirus policy | `MDE-Windows-Pilot-Antivirus-Protection` |
-| ASR policy | `MDE-Windows-Pilot-ASR-Rules` |
-| Deployment approach | Controlled pilot |
+| **Item**            | **Details**                              |
+| ------------------- | ---------------------------------------- |
+| Pilot device        | `WIN11-SOC-02`                           |
+| Security group      | `SG-MDE-Windows-Pilot`                   |
+| Management platform | Microsoft Intune                         |
+| Security platform   | Microsoft Defender for Endpoint          |
+| Antivirus policy    | `MDE-Windows-Pilot-Antivirus-Protection` |
+| ASR policy          | `MDE-Windows-Pilot-ASR-Rules`            |
+| Deployment approach | Controlled pilot                         |
 
 The policies were assigned to a dedicated pilot security group rather than all users or devices in the tenant.
 
@@ -99,3 +100,16 @@ This rollback plan provides a controlled recovery approach for the Scenario 2 pi
 It covers Microsoft Defender Antivirus and ASR policy recovery, including rollback triggers, recovery steps, validation checks and security considerations.
 
 The documented approach supports controlled pilot management while helping minimise operational disruption and maintain endpoint security.
+
+
+## 10. Supporting Evidence
+
+The following screenshots show the endpoint protection policies covered by this rollback plan.
+
+### 10.1 Microsoft Defender Antivirus Policy
+
+![Antivirus Policy Configuration](../screenshots-sanitised/02-MDE-Antivirus-Protection-Configuration.png)
+
+### 10.2 Attack Surface Reduction Policy
+
+![ASR Policy Configuration](../screenshots-sanitised/08-MDE-ASR-Policy-Configuration.png)
