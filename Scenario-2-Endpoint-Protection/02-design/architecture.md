@@ -1,64 +1,35 @@
-
 # Microsoft Defender for Endpoint – Scenario 2 Architecture
 
 ## 1. Architecture Overview
 
-This architecture shows the relationship between Microsoft Intune, the pilot security group, endpoint security policies, the Windows pilot device and Microsoft Defender for Endpoint monitoring.
+The Scenario 2 architecture uses Microsoft Intune to manage endpoint security policies and deploy them to a controlled Windows pilot device.
 
-## 2. Architecture Diagram
+The pilot device, `WIN11-SOC-02`, is included in the security group `SG-MDE-Windows-Pilot`. This group provides the scope for the endpoint protection and Attack Surface Reduction (ASR) policies.
 
-```mermaid
-flowchart TB
-    A["Microsoft Intune<br/>Policy Management"]
+## 2. Architecture Components
 
-    B["Security Group<br/>SG-MDE-Windows-Pilot"]
-    C["Antivirus Protection Policy"]
-    D["Attack Surface Reduction Policy<br/>7 Rules - Audit Mode"]
-
-    E["Pilot Endpoint<br/>WIN11-SOC-02"]
-    F["Endpoint Security Controls"]
-    G["Validation and Testing"]
-    H["Security Events and<br/>Device Timeline"]
-    I["Microsoft Defender for Endpoint<br/>Security Portal"]
-    J["Exposure Review and<br/>Remediation Planning"]
-
-    A --> B
-    A --> C
-    A --> D
-
-    B --> E
-    C --> E
-    D --> E
-
-    E --> F
-    F --> G
-    G --> H
-    H --> I
-    I --> J
-
-    I -.-> A
-
-    classDef blue fill:#e4f3fc,stroke:#b8d9ec,color:#174c70,stroke-width:1px
-    class A,B,C,D,E,F,G,H,I,J blue
-
-    linkStyle default stroke:#999,stroke-width:1px
-```
-
-## 3. Architecture Components
-
-| Component | Responsibility |
+| Component | Purpose |
 |---|---|
-| Microsoft Intune | Endpoint policy management |
-| Pilot security group | Defines the pilot deployment scope |
-| Antivirus policy | Configures antivirus protection |
-| ASR policy | Applies seven ASR rules in Audit mode |
-| WIN11-SOC-02 | Pilot Windows endpoint |
-| Defender portal | Endpoint security monitoring |
-| Exposure review | Identifies security improvement opportunities |
+| Microsoft Intune | Manage and deploy endpoint security policies. |
+| SG-MDE-Windows-Pilot | Define the pilot deployment scope. |
+| Antivirus Protection Policy | Configure Microsoft Defender Antivirus protection. |
+| ASR Policy | Configure seven selected Attack Surface Reduction rules in Audit mode. |
+| WIN11-SOC-02 | Windows 11 pilot endpoint used for testing. |
+| Microsoft Defender for Endpoint | Monitor endpoint security status and security events. |
 
-## 4. Deployment Flow
+## 3. Deployment Flow
 
-Microsoft Intune manages the endpoint security policies. The policies are assigned to the pilot security group and applied to the Windows pilot endpoint.
+1. Create the pilot security group in the management environment.
+2. Add `WIN11-SOC-02` to the pilot group.
+3. Configure the Antivirus and ASR security policies.
+4. Assign the policies to the pilot group.
+5. Validate the endpoint protection settings.
+6. Review security events and recommendations in Microsoft Defender.
 
-The endpoint is then monitored and validated through Microsoft Defender for Endpoint. Findings are used to support security recommendations and future deployment decisions.
+## 4. Architecture Diagram Reference
 
+The architecture diagram is included in the main [Scenario 2 README](../README.md) to avoid duplicating the same diagram in multiple documents.
+
+## 5. Design Outcome
+
+The architecture provides a controlled pilot environment for testing endpoint protection settings before considering wider deployment.
