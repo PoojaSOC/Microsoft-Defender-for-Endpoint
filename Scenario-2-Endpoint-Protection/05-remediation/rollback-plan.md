@@ -1,4 +1,4 @@
-# Microsoft Defender for Endpoint – Rollback Plan
+# Microsoft Defender for Endpoint – Rollback and Recovery Plan
 
 ## 1. Objective
 
@@ -16,6 +16,7 @@ The plan aims to minimise operational disruption while maintaining appropriate e
 | Security platform | Microsoft Defender for Endpoint |
 | Antivirus policy | `MDE-Windows-Pilot-Antivirus-Protection` |
 | ASR policy | `MDE-Windows-Pilot-ASR-Rules` |
+| Deployment approach | Controlled pilot |
 
 The policies were assigned to a dedicated pilot security group rather than all users or devices in the tenant.
 
@@ -47,20 +48,20 @@ If the pilot Antivirus policy causes unexpected issues, follow these steps:
 
 ## 5. ASR Rollback and Recovery Procedure
 
-If an Attack Surface Reduction (ASR) rule affects a legitimate application or process:
+If an Attack Surface Reduction (ASR) rule affects a legitimate application or process, follow these steps:
 
 1. Identify the affected device and application.
 2. Review Microsoft Defender alerts and ASR events.
 3. Identify the ASR rule associated with the issue.
 4. Confirm whether the affected application or process is legitimate.
 5. Obtain security approval before changing the policy.
-6. If approved, change only the affected ASR rule from Block to Audit. Use Disabled only when justified and approved.
+6. If the affected rule is in Block mode, change only that rule to Audit mode. Use Disabled only when justified and approved.
 7. Synchronise the affected device with Microsoft Intune.
 8. Test the application again.
 9. Review security events and confirm normal operation.
 10. Record the investigation, policy changes and recovery outcome.
 
-**Current ASR status:** All seven selected ASR rules remain in Audit mode on `WIN11-SOC-02`. No Block-mode enforcement has been performed during this pilot.
+**Current ASR status:** All seven selected ASR rules remain in Audit mode on `WIN11-SOC-02`. No Block-mode enforcement has been performed during this pilot. The ASR rollback procedure is documented for potential future enforcement.
 
 ## 6. Recovery Verification
 
@@ -95,4 +96,6 @@ Do not disable all ASR rules to resolve an issue affecting one application. Revi
 
 This rollback plan provides a controlled recovery approach for the Scenario 2 pilot environment.
 
-It covers Microsoft Defender Antivirus and ASR policy recovery, including rollback triggers, recovery steps and validation checks.
+It covers Microsoft Defender Antivirus and ASR policy recovery, including rollback triggers, recovery steps, validation checks and security considerations.
+
+The documented approach supports controlled pilot management while helping minimise operational disruption and maintain endpoint security.
