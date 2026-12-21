@@ -75,9 +75,46 @@ The main objectives were to:
 | PUA protection | Block mode |
 | Network Protection | Audit mode |
 
-## 4. Security Configuration and Implementation
 
-### 4.1 Microsoft Defender Antivirus
+## 4. Learner Responsibilities and Scope Boundaries
+
+### Learner Responsibilities
+
+My responsibilities during this practical project included:
+
+- Reviewing the business scenario and identifying endpoint security requirements.
+- Planning the pilot endpoint security configuration.
+- Creating and assigning Microsoft Intune security policies.
+- Configuring Microsoft Defender Antivirus and protection settings.
+- Selecting and configuring seven Attack Surface Reduction rules.
+- Enabling and validating Tamper Protection.
+- Performing safe security tests and reviewing Defender events.
+- Reviewing security recommendations and prioritising remediation.
+- Documenting configuration decisions, test results and limitations.
+- Preparing recommendations for monitoring, exceptions and rollback.
+
+### Scope Boundaries
+
+This project was conducted in a controlled lab environment using the Windows 11 pilot device `WIN11-SOC-02`.
+
+The scope included:
+
+- One pilot endpoint.
+- The `SG-MDE-Windows-Pilot` security group.
+- Microsoft Defender Antivirus and ASR policies.
+- Endpoint protection configuration and validation.
+- Security event review and evidence collection.
+
+This was a practical lab exercise, not a production deployment.
+
+The ASR rules remained in Audit mode. EDR in Block Mode was not enabled. The Microsoft ASR demonstration tool was executed, but a matching event for the selected rule was not confirmed.
+
+All findings and recommendations were based on the available lab evidence.
+
+
+## 4.0. Security Configuration and Implementation
+
+### 4.0.1 Microsoft Defender Antivirus
 
 Configured and verified Microsoft Defender Antivirus protection on the pilot endpoint.
 
@@ -125,7 +162,7 @@ EDR in Block Mode was left disabled in this lab. The decision and its applicabil
 
 ## 5. Validation and Testing
 
-The following validation activities were performed:
+The following validation activities were performed on the pilot endpoint `WIN11-SOC-02`:
 
 | Test | Result |
 |---|---|
@@ -142,7 +179,9 @@ The following validation activities were performed:
 | Defender timeline and events | Reviewed |
 | Incident review | No incident generated during the lab validation |
 
-**Validation limitation:** The Microsoft ASR demonstration tool was executed using the obfuscated-script demonstration. However, no matching ASR event for the selected rule was identified. Existing ASR audit events for another rule were also reviewed. This result was recorded accurately rather than treated as a confirmed successful detection.
+**Validation limitation:** The Microsoft ASR demonstration tool was executed using the obfuscated-script demonstration. However, no matching ASR event for the selected rule was identified. Existing ASR audit events for another rule were also reviewed. This result was documented accurately rather than treated as a confirmed successful detection.
+
+For detailed test cases, expected versus actual results and supporting evidence, see the [Endpoint Protection Validation Report](04-validation/07-endpoint-protection-validation.md).
 
 ## 6. Exposure Review and Remediation Planning
 
