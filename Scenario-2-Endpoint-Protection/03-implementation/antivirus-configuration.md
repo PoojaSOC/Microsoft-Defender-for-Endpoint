@@ -1,3 +1,4 @@
+
 # Microsoft Defender Antivirus Configuration
 
 ## 1. Objective
@@ -6,7 +7,7 @@ The objective was to configure and verify Microsoft Defender Antivirus protectio
 
 ## 2. Pilot Scope
 
-| Item | Configuration |
+| **Item** | **Configuration** |
 |---|---|
 | Pilot device | WIN11-SOC-02 |
 | Security group | SG-MDE-Windows-Pilot |
@@ -18,7 +19,7 @@ The objective was to configure and verify Microsoft Defender Antivirus protectio
 
 The following protection settings were reviewed and configured:
 
-| Security setting | Configuration |
+| **Security setting** | **Configuration** |
 |---|---|
 | Microsoft Defender Antivirus | Enabled |
 | Real-time protection | Enabled |
@@ -90,15 +91,34 @@ The configuration was limited to the controlled pilot device rather than deploye
 
 ## 9. Evidence
 
-Relevant sanitised screenshots are stored in the existing `screenshots-sanitised/` folder.
+### 9.1 Antivirus Policy Configuration
 
-Evidence includes:
+![Microsoft Defender Antivirus Policy Configuration](../screenshots-sanitised/02-MDE-Antivirus-Protection-Configuration.png)
 
-- Defender Antivirus policy configuration.
-- Antivirus health and PowerShell verification.
-- Real-time and behaviour monitoring status.
-- Cloud-delivered protection and automatic sample submission.
-- Tamper Protection enabled.
-- Local Tamper Protection test.
-- EDR in Block Mode status.
-- Defender role-management page review.
+### 9.2 Antivirus Policy Assignment
+
+![Antivirus Policy Assignment Success](../screenshots-sanitised/06-Antivirus-Policy-Assignment-Success.png)
+
+### 9.3 Pilot Security Group Membership
+
+![Pilot Security Group Membership](../screenshots-sanitised/11-SG-MDE-Windows-Pilot-Membership.png)
+
+### 9.4 Defender Antivirus Health Verification
+
+![WIN11-SOC-02 PowerShell Evidence](../screenshots-sanitised/WIN11-SOC-02-PowerShell-Evidence.txt.png)
+
+### 9.5 Tamper Protection Enabled
+
+![Tamper Protection Enabled](../screenshots-sanitised/06-Tamper-Protection-Enabled.png)
+
+### 9.6 Tamper Protection Validation
+
+![Real-Time Protection Tamper Test](../screenshots-sanitised/06-Real-Time-Protection-Tamper-Test.png)
+
+### 9.7 EDR in Block Mode Status
+
+![EDR Block Mode Status](../screenshots-sanitised/06-EDR-Block-Mode-Status.png)
+
+### 9.8 Defender Roles Review
+
+![Microsoft Defender Roles Review](../screenshots-sanitised/06-Defender-Roles-Review.png)
