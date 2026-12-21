@@ -2,7 +2,7 @@
 
 ## 1. Objective
 
-The objective was to configure Microsoft Defender Antivirus protection for the Windows pilot device as part of the Scenario 2 endpoint protection exercise.
+The objective was to configure and verify Microsoft Defender Antivirus protection for the Windows pilot device as part of the endpoint protection exercise.
 
 ## 2. Pilot Scope
 
@@ -16,7 +16,7 @@ The objective was to configure Microsoft Defender Antivirus protection for the W
 
 ## 3. Antivirus Protection Settings
 
-The following protection settings were reviewed and configured for the pilot:
+The following protection settings were reviewed and configured:
 
 | Security setting | Configuration |
 |---|---|
@@ -30,27 +30,75 @@ The following protection settings were reviewed and configured for the pilot:
 
 ## 4. Configuration Verification
 
-The Windows pilot device was checked to confirm that the main Defender Antivirus protection components were enabled.
-
-The PowerShell command below was used to review the device's antivirus status:
+PowerShell was used to verify the Defender Antivirus health and protection status.
 
 ```powershell
 Get-MpComputerStatus | Select-Object AMServiceEnabled, AntivirusEnabled, RealTimeProtectionEnabled, BehaviorMonitorEnabled, IsTamperProtected, AMRunningMode
 ```
 
-The reported results showed that the main antivirus protection components were enabled and Microsoft Defender Antivirus was running in Normal mode.
+The results confirmed:
 
-## 5. Implementation Outcome
+- AMServiceEnabled: True
+- AntivirusEnabled: True
+- RealTimeProtectionEnabled: True
+- BehaviorMonitorEnabled: True
+- IsTamperProtected: True
+- AMRunningMode: Normal
 
-The pilot antivirus configuration established a baseline of endpoint protection for the Windows device. Cloud-delivered protection and automatic sample submission were also enabled to support threat detection and protection.
+## 5. Tamper Protection Validation
 
-The configuration was limited to the pilot scope rather than being deployed across all organisational devices.
+Tamper Protection was enabled and its behaviour was checked through the Windows Security interface.
 
-## 6. Evidence
+During the local protection test, the Real-time protection setting displayed a message indicating that Tamper Protection was preventing changes. The toggle was greyed out and remained ON.
 
-Relevant sanitised screenshots should be stored in the `screenshots-sanitised/` folder, including evidence of:
+**Result:** The local protection test passed.
 
-- Antivirus policy configuration.
+This demonstrated protection against changes to the tested Defender setting. It did not establish protection against every possible administrator action or bypass method.
+
+## 6. EDR in Block Mode Review
+
+EDR in Block Mode was reviewed in the Microsoft Defender portal.
+
+**Final decision: Kept OFF.**
+
+Microsoft Defender Antivirus was already running in Normal mode as the active antivirus solution. EDR in Block Mode was therefore not enabled in this pilot configuration.
+
+This was a configuration decision, not a failed test.
+
+## 7. Security Operations Access Review
+
+The Microsoft Defender XDR role-management page was reviewed. The Roles page did not display role entries or user assignments in the lab environment.
+
+No additional administrative permissions were assigned.
+
+Recommended access principles include:
+
+- Apply the Principle of Least Privilege.
+- Give users only the permissions required for their responsibilities.
+- Reserve administrative roles for authorised personnel.
+- Avoid unnecessary Global Administrator access.
+
+Role assignments could not be independently verified in this lab.
+
+## 8. Implementation Outcome
+
+The pilot device had Microsoft Defender Antivirus running in Normal mode, with real-time protection, behaviour monitoring, cloud-delivered protection and Tamper Protection enabled.
+
+The local Tamper Protection test was successful. EDR in Block Mode was reviewed and deliberately left disabled.
+
+The configuration was limited to the controlled pilot device rather than deployed across all organisational endpoints.
+
+## 9. Evidence
+
+Relevant sanitised screenshots are stored in the existing `screenshots-sanitised/` folder.
+
+Evidence includes:
+
+- Defender Antivirus policy configuration.
+- Antivirus health and PowerShell verification.
 - Real-time and behaviour monitoring status.
 - Cloud-delivered protection and automatic sample submission.
-- Defender Antivirus health on WIN11-SOC-02.
+- Tamper Protection enabled.
+- Local Tamper Protection test.
+- EDR in Block Mode status.
+- Defender role-management page review.
