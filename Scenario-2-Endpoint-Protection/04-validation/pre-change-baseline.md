@@ -1,3 +1,4 @@
+
 # Microsoft Defender for Endpoint – Pre-Change Baseline
 
 ## 1. Objective
@@ -10,13 +11,13 @@ The assessment focused on Microsoft Defender Antivirus health, security intellig
 
 **Device:** `WIN11-SOC-01`
 
-| Setting | Actual Result | Status |
-|---|---|---|
-| AMRunningMode | Normal | Passed |
-| AMServiceEnabled | True | Passed |
-| AntivirusEnabled | True | Passed |
-| RealTimeProtectionEnabled | True | Passed |
-| BehaviorMonitorEnabled | True | Passed |
+| **Setting**               | **Actual Result** | **Status** |
+| ------------------------- | ----------------- | ---------- |
+| AMRunningMode             | Normal            | Passed     |
+| AMServiceEnabled          | True              | Passed     |
+| AntivirusEnabled          | True              | Passed     |
+| RealTimeProtectionEnabled | True              | Passed     |
+| BehaviorMonitorEnabled    | True              | Passed     |
 
 **Conclusion:**
 
@@ -26,12 +27,12 @@ The antivirus service, antivirus protection, real-time protection and behaviour 
 
 ## 3. Security Intelligence Baseline
 
-| Baseline Item | Actual Result |
-|---|---|
-| Antivirus Signature Version | 1.467.51.0 |
-| Last Updated | 17 December 2026, 11:32 AM |
-| Signature Age | 0 days |
-| Status | Passed |
+| **Baseline Item**           | **Actual Result**          |
+| --------------------------- | -------------------------- |
+| Antivirus Signature Version | 1.467.51.0                 |
+| Last Updated                | 17 December 2026, 11:32 AM |
+| Signature Age               | 0 days                     |
+| Status                      | Passed                     |
 
 **Conclusion:**
 
@@ -39,13 +40,13 @@ Microsoft Defender security intelligence was recently updated. The signature age
 
 ## 4. EDR Sensor Baseline
 
-| Baseline Item | Actual Result |
-|---|---|
-| Service Name | Sense |
-| Display Name | Windows Defender Advanced Threat Protection |
-| Service Status | Running |
-| Startup Type | Automatic |
-| Result | Passed – local check |
+| **Baseline Item** | **Actual Result**                            |
+| ----------------- | -------------------------------------------- |
+| Service Name      | Sense                                        |
+| Display Name      | Windows Defender Advanced Threat Protection |
+| Service Status    | Running                                      |
+| Startup Type      | Automatic                                    |
+| Result            | Passed – local check                         |
 
 **Conclusion:**
 
@@ -55,23 +56,34 @@ The local service status confirms that the sensor service was running but does n
 
 ## 5. Additional Security Baseline Review
 
-| Baseline Item | Actual Result | Status |
-|---|---|---|
-| Device onboarding | Successfully onboarded to Microsoft Defender for Endpoint. | Passed – historical evidence |
-| Current alerts | Defender portal showed zero alerts at the time of review. | Reviewed |
-| Security recommendations | Not available in the lab portal during the assessment. | Not available |
+| **Baseline Item**        | **Actual Result**                                           | **Status**                   |
+| ------------------------ | ----------------------------------------------------------- | ---------------------------- |
+| Device onboarding        | Successfully onboarded to Microsoft Defender for Endpoint. | Passed – historical evidence |
+| Current alerts           | Defender portal showed zero alerts at the time of review.   | Reviewed                     |
+| Security recommendations | Not available in the lab portal during the assessment.      | Not available                |
 
 Security recommendations could not be reviewed because the Recommendations section was not available in the lab tenant. This may have been related to licensing or tenant permissions.
 
 ## 6. Evidence Collected
 
-The following screenshots were collected during the earlier onboarding and baseline assessment:
+The following screenshots were collected during the earlier onboarding and baseline assessment.
 
-- `03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png`
-- `01-WIN11-SOC-01-Defender-Antivirus-Health-Baseline.png`
-- `02-WIN11-SOC-01-Security-Intelligence-Baseline.png`
-- `03-WIN11-SOC-01-EDR-Sensor-Status.png`
-- `04-WIN11-SOC-01-Defender-Alerts-Baseline.png`
+### 6.1 Defender Onboarding Success
+
+![WIN11-SOC-01 Defender Onboarding Success](../screenshots-sanitised/03-WIN11-SOC-01-MDE-Onboarding-Success-sanitised.png)
+
+### 6.2 Defender Antivirus Health Baseline
+
+![WIN11-SOC-01 Defender Antivirus Health Baseline](../screenshots-sanitised/01-WIN11-SOC-01-Defender-Antivirus-Health-Baseline.png)
+
+### 6.3 Security Intelligence Baseline
+
+![WIN11-SOC-01 Security Intelligence Baseline](../screenshots-sanitised/02-WIN11-SOC-01-Security-Intelligence-Baseline.png)
+
+### 6.4 EDR Sensor Status
+
+![WIN11-SOC-01 EDR Sensor Status](../screenshots-sanitised/03-WIN11-SOC-01-EDR-Sensor-Status.png)
+
 
 ## 7. Baseline Assessment
 
