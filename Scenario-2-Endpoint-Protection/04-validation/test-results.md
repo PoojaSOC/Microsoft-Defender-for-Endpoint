@@ -22,18 +22,19 @@ The results below record the observed configuration and testing outcomes.
 
 | Test ID | Validation activity | Expected result | Actual result | Status |
 |---|---|---|---|---|
-| TC01 | Defender Antivirus health | Antivirus enabled in Normal mode | Antivirus was enabled and running in Normal mode | Passed |
-| TC02 | Real-time protection | Enabled | Enabled | Passed |
-| TC03 | Behaviour monitoring | Enabled | Enabled | Passed |
-| TC04 | Cloud protection settings | Cloud-delivered protection and automatic sample submission enabled | Both settings were enabled | Passed |
-| TC05 | ASR rules | Seven selected rules in Audit mode | Seven rules configured with action value `2` (Audit) | Passed |
-| TC06 | Network Protection | Audit mode configured | Configured in Audit mode | Passed |
-| TC07 | PUA protection | Block mode configured | PUA protection value `1` (Block) | Passed |
-| TC08 | Tamper Protection | Enabled | Enabled | Passed |
-| TC09 | Antivirus quick scan | Scan completes and results are recorded | Scan completed: 31,637 files scanned, 0 threats detected, 34 seconds | Passed |
-| TC10 | Safe ASR demonstration | Relevant ASR audit event recorded | Demonstration performed, but a matching event for the selected rule was not confirmed | Not confirmed |
-| TC11 | Defender security events | Available events reviewed | Device timeline and available ASR audit events reviewed | Reviewed |
-| TC12 | Exposure recommendations | Available recommendations reviewed | Five recommendations reviewed and prioritised | Completed |
+| TC01 | Defender Antivirus health | Antivirus enabled in Normal mode | Antivirus was enabled and running in Normal mode. PowerShell confirmed AMServiceEnabled and AntivirusEnabled were True. | Passed |
+| TC02 | Real-time protection | Enabled | Real-time protection was enabled. | Passed |
+| TC03 | Behaviour monitoring | Enabled | Behaviour monitoring was enabled. | Passed |
+| TC04 | Cloud protection settings | Cloud-delivered protection and automatic sample submission enabled | Both settings were enabled. | Passed |
+| TC05 | ASR rules | Seven selected rules in Audit mode | Seven rules were configured on WIN11-SOC-02 with action value `2` (Audit). | Passed |
+| TC06 | Network Protection | Audit mode configured and activity reviewed | Audit mode was configured. No matching Network Protection events were found during the review. | Partially validated |
+| TC07 | PUA protection | Block mode configured | PUA protection was set to Block apps. Block downloads was OFF. | Configuration verified |
+| TC08 | Tamper Protection | Enabled | Tamper Protection was enabled. | Passed |
+| TC09 | Antivirus quick scan | Scan completes and results are recorded | Scan completed: 31,637 files scanned, 0 threats detected, in 34 seconds. | Passed |
+| TC10 | Safe ASR demonstration | Relevant ASR audit event recorded | The demonstration was performed, but a matching event for the selected rule was not confirmed. | Not confirmed |
+| TC11 | Defender security events | Available security events reviewed | Four Event ID 1122 ASR audit entries were identified, and ASR-related activity was visible in the device timeline. | Reviewed |
+| TC12 | Exposure recommendations | Available recommendations reviewed | Five security recommendations were reviewed and prioritised. | Completed |
+| TC13 | Incident and alert review | Review generated incidents and alerts | Defender Cases page showed zero incident cases during the review. | Reviewed – no incident found |
 
 ## 4. ASR Validation Notes
 
@@ -57,7 +58,9 @@ The Microsoft Defender Antivirus quick scan completed successfully.
 
 ## 6. Validation Limitations
 
-- A matching ASR event for the safe demonstration was not confirmed.
+- ASR rules remained in Audit mode.
+- No incident was generated.
+- A specific controlled ASR demonstration was not performed.
 - The validation was conducted in a controlled lab environment.
 - The results do not represent a full production security assessment.
 
