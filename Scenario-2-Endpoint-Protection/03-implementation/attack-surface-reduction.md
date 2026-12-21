@@ -7,7 +7,7 @@ The objective was to configure Microsoft Defender Attack Surface Reduction (ASR)
 
 ## 2. Pilot Scope
 
-| Item | Configuration |
+| **Item** | **Configuration** |
 |---|---|
 | Pilot device | WIN11-SOC-02 |
 | Security group | SG-MDE-Windows-Pilot |
@@ -19,7 +19,7 @@ The objective was to configure Microsoft Defender Attack Surface Reduction (ASR)
 
 Seven ASR rules were selected and configured in **Audit mode**.
 
-| No. | ASR protection rule | Mode |
+| **No.** | **ASR protection rule** | **Mode** |
 |---|---|---|
 | 1 | Block Office apps from creating child processes | Audit |
 | 2 | Block Office apps from injecting code into other processes | Audit |
@@ -39,8 +39,11 @@ This helps identify possible business application compatibility issues before mo
 
 The ASR rule configuration was reviewed on the pilot endpoint using PowerShell.
 
+The following commands were used:
+
 ```powershell
 Get-MpPreference | Select-Object -ExpandProperty AttackSurfaceReductionRules_Ids
+
 Get-MpPreference | Select-Object -ExpandProperty AttackSurfaceReductionRules_Actions
 ```
 
@@ -56,9 +59,36 @@ No ASR rules were changed to Block mode during this exercise.
 
 ## 7. Evidence
 
-Relevant sanitised screenshots should be stored in the `screenshots-sanitised/` folder:
+Relevant sanitised screenshots are stored in the existing `screenshots-sanitised/` folder.
 
-- ASR policy configuration in Microsoft Intune.
-- Seven selected ASR rules and their Audit mode settings.
-- PowerShell output showing the ASR rule actions.
-- Relevant ASR audit events, where available.
+### 7.1 ASR Policy Configuration
+
+![Microsoft Defender ASR Policy Configuration](../screenshots-sanitised/08-MDE-ASR-Policy-Configuration.png)
+
+### 7.2 ASR Policy Deployment Success
+
+![ASR Pilot Device Deployment Success](../screenshots-sanitised/09-MDE-ASR-Pilot-Device-Deployment-Success.png)
+
+### 7.3 ASR Per-Setting Deployment Status
+
+![ASR Per-Setting Deployment Status](../screenshots-sanitised/10-MDE-ASR-Per-Setting-Deployment-Status.png)
+
+### 7.4 ASR Rules Audit Validation
+
+![ASR Rules Audit Validation](../screenshots-sanitised/10-MDE-ASR-Rules-Audit-Validation.png)
+
+### 7.5 ASR Audit Events
+
+![ASR Audit Events](../screenshots-sanitised/07-06-ASR-Audit-Events.png)
+
+### 7.6 ASR Device Timeline
+
+![ASR Device Timeline](../screenshots-sanitised/07-07-ASR-Device-Timeline.png)
+
+### 7.7 ASR Policy Review
+
+![ASR Policy Review](../screenshots-sanitised/ASR-Policy-Review.png)
+
+### 7.8 PowerShell Configuration Evidence
+
+![WIN11-SOC-02 PowerShell Evidence](../screenshots-sanitised/WIN11-SOC-02-PowerShell-Evidence.txt.png)
